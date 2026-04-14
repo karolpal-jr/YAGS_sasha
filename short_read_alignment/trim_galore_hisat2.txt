@@ -1,0 +1,5 @@
+#this files contains commands that were used to perform quality check and alignemnt of short-read Illumina data
+
+trim_galore --paired fasta_1.fastq fasta_2.fastq
+
+hisat2 -x genome_index -1 reads_1.fq -2 reads_2.fq -S alignment.sam
